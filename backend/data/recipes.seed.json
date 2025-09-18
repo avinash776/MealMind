@@ -1,0 +1,127 @@
+[
+  {
+    "id": "r-overnight-oats",
+    "title": "Rainbow Overnight Oats",
+    "image": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Global",
+    "diets": ["vegetarian"],
+    "difficulty": "easy",
+    "totalTime": 10,
+    "servings": 2,
+    "nutrition": {"cal": 380, "protein": 12, "carbs": 55, "fat": 10},
+    "tags": ["breakfast", "prep-ahead", "budget"],
+    "ingredients": [
+      {"name":"rolled oats","qty":1,"unit":"cup"},
+      {"name":"milk","qty":1,"unit":"cup","note":"or plant milk"},
+      {"name":"chia seeds","qty":2,"unit":"tbsp"},
+      {"name":"yogurt","qty":0.5,"unit":"cup"},
+      {"name":"frozen berries","qty":1,"unit":"cup"}
+    ],
+    "steps": [
+      {"text":"Stir oats, chia, milk, and yogurt in a jar.", "minutes": 3},
+      {"text":"Top with berries and chill overnight.", "minutes": 2},
+      {"text":"Serve cold. Add honey if you like.", "minutes": 1}
+    ],
+    "source": "https://example.com/overnight-oats"
+  },
+  {
+    "id": "r-stirfry",
+    "title": "Neon Veggie Stir-Fry",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Asian",
+    "diets": ["vegan"],
+    "difficulty": "medium",
+    "totalTime": 20,
+    "servings": 2,
+    "nutrition": {"cal": 420, "protein": 18, "carbs": 60, "fat": 12},
+    "tags": ["dinner", "15-min", "colorful"],
+    "ingredients": [
+      {"name":"rice noodles","qty":200,"unit":"g"},
+      {"name":"tofu","qty":200,"unit":"g","note":"firm"},
+      {"name":"broccoli","qty":1,"unit":"head"},
+      {"name":"bell pepper","qty":1,"unit":""},
+      {"name":"soy sauce","qty":3,"unit":"tbsp"},
+      {"name":"garlic","qty":3,"unit":"clove"}
+    ],
+    "steps": [
+      {"text":"Soak noodles and pan-fry tofu cubes.", "minutes": 6},
+      {"text":"Stir-fry veg, add noodles and sauce.", "minutes": 8},
+      {"text":"Toss until glossy and serve.", "minutes": 3}
+    ],
+    "source": "https://example.com/stirfry"
+  },
+  {
+    "id": "r-buddha-bowl",
+    "title": "Sunburst Buddha Bowl",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Global",
+    "diets": ["vegan", "gluten-free"],
+    "difficulty": "easy",
+    "totalTime": 25,
+    "servings": 2,
+    "nutrition": {"cal": 500, "protein": 20, "carbs": 65, "fat": 18},
+    "tags": ["lunch", "bowls", "meal-prep"],
+    "ingredients": [
+      {"name":"quinoa","qty":1,"unit":"cup"},
+      {"name":"chickpeas","qty":1,"unit":"can"},
+      {"name":"spinach","qty":2,"unit":"cup"},
+      {"name":"avocado","qty":1,"unit":""},
+      {"name":"carrot","qty":1,"unit":""}
+    ],
+    "steps": [
+      {"text":"Cook quinoa.", "minutes": 15},
+      {"text":"Roast chickpeas.", "minutes": 10},
+      {"text":"Assemble bowl with veg and avocado.", "minutes": 5}
+    ],
+    "source": "https://example.com/buddha-bowl"
+  }
+  ,
+  {
+    "id": "r-pasta-arrabbiata",
+    "title": "Electric Arrabbiata Pasta",
+    "image": "https://images.unsplash.com/photo-1521389508051-d7ffb5dc8bbf?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Italian",
+    "diets": ["vegetarian"],
+    "difficulty": "easy",
+    "totalTime": 25,
+    "servings": 2,
+    "nutrition": {"cal": 520, "protein": 15, "carbs": 85, "fat": 12},
+    "tags": ["dinner", "comfort", "spicy"],
+    "ingredients": [
+      {"name":"spaghetti","qty":200,"unit":"g"},
+      {"name":"tomato","qty":4,"unit":""},
+      {"name":"garlic","qty":3,"unit":"clove"},
+      {"name":"chili flakes","qty":1,"unit":"tsp"},
+      {"name":"olive oil","qty":2,"unit":"tbsp"}
+    ],
+    "steps": [
+      {"text":"Boil pasta until al dente.", "minutes": 10},
+      {"text":"Sauté garlic, chili, and tomatoes.", "minutes": 8},
+      {"text":"Toss pasta with sauce.", "minutes": 3}
+    ],
+    "source": "https://example.com/arrabbiata"
+  },
+  {
+    "id": "r-choco-oats",
+    "title": "Midnight Chocolate Oats",
+    "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Global",
+    "diets": ["vegan"],
+    "difficulty": "easy",
+    "totalTime": 8,
+    "servings": 2,
+    "nutrition": {"cal": 420, "protein": 11, "carbs": 60, "fat": 14},
+    "tags": ["breakfast", "dessert", "prep-ahead"],
+    "ingredients": [
+      {"name":"rolled oats","qty":1,"unit":"cup"},
+      {"name":"oat milk","qty":1,"unit":"cup"},
+      {"name":"cocoa powder","qty":2,"unit":"tbsp"},
+      {"name":"banana","qty":1,"unit":""}
+    ],
+    "steps": [
+      {"text":"Mix oats, milk, cocoa.", "minutes": 3},
+      {"text":"Mash banana and fold in.", "minutes": 2}
+    ],
+    "source": "https://example.com/choco-oats"
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "id": "r-avocado-toast",
+    "title": "Sunny Avocado Toast",
+    "image": "https://images.unsplash.com/photo-1541516160071-4bb0c5af65d8?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Global",
+    "diets": ["vegan"],
+    "difficulty": "easy",
+    "totalTime": 8,
+    "servings": 1,
+    "nutrition": { "cal": 320, "protein": 7, "carbs": 34, "fat": 18 },
+    "tags": ["breakfast"],
+    "ingredients": [
+      { "name": "bread", "qty": 2, "unit": "slice" },
+      { "name": "avocado", "qty": 1, "unit": "" },
+      { "name": "lemon", "qty": 0.5, "unit": "" }
+    ],
+    "steps": [
+      { "text": "Toast bread.", "minutes": 3 },
+      { "text": "Mash avocado with lemon and salt; spread.", "minutes": 4 }
+    ],
+    "source": "https://example.com/avo-toast"
+  },
+  {
+    "id": "r-chickpea-curry",
+    "title": "Golden Chickpea Curry",
+    "image": "https://images.unsplash.com/photo-1625944527549-4fdf75f1a4bb?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Indian",
+    "diets": ["vegan", "gluten-free"],
+    "difficulty": "medium",
+    "totalTime": 30,
+    "servings": 3,
+    "nutrition": { "cal": 520, "protein": 19, "carbs": 70, "fat": 16 },
+    "tags": ["dinner", "comfort"],
+    "ingredients": [
+      { "name": "chickpeas", "qty": 1, "unit": "can" },
+      { "name": "coconut milk", "qty": 1, "unit": "can" },
+      { "name": "curry paste", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      { "text": "Simmer sauce, add chickpeas.", "minutes": 20 },
+      { "text": "Finish with herbs.", "minutes": 5 }
+    ],
+    "source": "https://example.com/chana"
+  },
+  {
+    "id": "r-pesto-pasta",
+    "title": "Basil Pesto Pasta",
+    "image": "https://images.unsplash.com/photo-1523983302122-73e702ae0c4a?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Italian",
+    "diets": ["vegetarian"],
+    "difficulty": "easy",
+    "totalTime": 18,
+    "servings": 2,
+    "nutrition": { "cal": 540, "protein": 17, "carbs": 72, "fat": 20 },
+    "tags": ["dinner"],
+    "ingredients": [
+      { "name": "pasta", "qty": 200, "unit": "g" },
+      { "name": "basil pesto", "qty": 4, "unit": "tbsp" }
+    ],
+    "steps": [
+      { "text": "Cook pasta.", "minutes": 10 },
+      { "text": "Toss with pesto.", "minutes": 3 }
+    ],
+    "source": "https://example.com/pesto"
+  },
+  {
+    "id": "r-salmon-bowl",
+    "title": "Teriyaki Salmon Bowl",
+    "image": "https://images.unsplash.com/photo-1553621042-2c6f8a0d7e8a?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Japanese",
+    "diets": [],
+    "difficulty": "medium",
+    "totalTime": 25,
+    "servings": 2,
+    "nutrition": { "cal": 600, "protein": 35, "carbs": 60, "fat": 22 },
+    "tags": ["bowl"],
+    "ingredients": [
+      { "name": "salmon", "qty": 2, "unit": "fillet" },
+      { "name": "rice", "qty": 1, "unit": "cup" },
+      { "name": "teriyaki sauce", "qty": 4, "unit": "tbsp" }
+    ],
+    "steps": [
+      { "text": "Cook rice.", "minutes": 15 },
+      { "text": "Glaze salmon and bake.", "minutes": 10 }
+    ],
+    "source": "https://example.com/salmon-bowl"
+  },
+  {
+    "id": "r-pancakes",
+    "title": "Fluffy Banana Pancakes",
+    "image": "https://images.unsplash.com/photo-1495214783159-3503fd1b572d?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "American",
+    "diets": ["vegetarian"],
+    "difficulty": "easy",
+    "totalTime": 20,
+    "servings": 2,
+    "nutrition": { "cal": 520, "protein": 12, "carbs": 85, "fat": 15 },
+    "tags": ["brunch"],
+    "ingredients": [
+      { "name": "banana", "qty": 1, "unit": "" },
+      { "name": "flour", "qty": 1, "unit": "cup" },
+      { "name": "milk", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      { "text": "Mix batter.", "minutes": 8 },
+      { "text": "Cook pancakes.", "minutes": 8 }
+    ],
+    "source": "https://example.com/pancakes"
+  },
+  {
+    "id": "r-falafel-wrap",
+    "title": "Crunchy Falafel Wrap",
+    "image": "https://images.unsplash.com/photo-1604908553752-b7f36a8d1832?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Middle Eastern",
+    "diets": ["vegan"],
+    "difficulty": "medium",
+    "totalTime": 28,
+    "servings": 2,
+    "nutrition": { "cal": 560, "protein": 20, "carbs": 65, "fat": 22 },
+    "tags": ["wraps"],
+    "ingredients": [
+      { "name": "falafel", "qty": 8, "unit": "piece" },
+      { "name": "tortilla", "qty": 2, "unit": "" },
+      { "name": "tahini", "qty": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      { "text": "Warm wraps and fill.", "minutes": 10 }
+    ],
+    "source": "https://example.com/falafel-wrap"
+  },
+  {
+    "id": "r-ramen-quick",
+    "title": "Quick Veg Ramen",
+    "image": "https://images.unsplash.com/photo-1544025161-5148d113b9a1?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Japanese",
+    "diets": ["vegetarian"],
+    "difficulty": "easy",
+    "totalTime": 18,
+    "servings": 2,
+    "nutrition": { "cal": 480, "protein": 14, "carbs": 70, "fat": 12 },
+    "tags": ["soup"],
+    "ingredients": [
+      { "name": "ramen noodles", "qty": 2, "unit": "pack" },
+      { "name": "miso paste", "qty": 1, "unit": "tbsp" },
+      { "name": "mushrooms", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      { "text": "Boil noodles, simmer broth.", "minutes": 10 }
+    ],
+    "source": "https://example.com/ramen"
+  },
+  {
+    "id": "r-cauli-tacos",
+    "title": "Smoky Cauliflower Tacos",
+    "image": "https://images.unsplash.com/photo-1543352632-efc984d62771?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Mexican",
+    "diets": ["vegan"],
+    "difficulty": "easy",
+    "totalTime": 22,
+    "servings": 3,
+    "nutrition": { "cal": 460, "protein": 12, "carbs": 62, "fat": 16 },
+    "tags": ["tacos"],
+    "ingredients": [
+      { "name": "corn tortillas", "qty": 6, "unit": "" },
+      { "name": "cauliflower", "qty": 1, "unit": "head" },
+      { "name": "chipotle", "qty": 1, "unit": "tbsp" }
+    ],
+    "steps": [
+      { "text": "Roast cauliflower.", "minutes": 15 },
+      { "text": "Assemble tacos.", "minutes": 5 }
+    ],
+    "source": "https://example.com/cauli-tacos"
+  },
+  {
+    "id": "r-soba-salad",
+    "title": "Sesame Soba Salad",
+    "image": "https://images.unsplash.com/photo-1544025164-5a741b8a6c42?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Asian",
+    "diets": ["vegan"],
+    "difficulty": "easy",
+    "totalTime": 16,
+    "servings": 2,
+    "nutrition": { "cal": 420, "protein": 14, "carbs": 62, "fat": 10 },
+    "tags": ["salad"],
+    "ingredients": [
+      { "name": "soba noodles", "qty": 200, "unit": "g" },
+      { "name": "sesame oil", "qty": 1, "unit": "tbsp" },
+      { "name": "edamame", "qty": 1, "unit": "cup" }
+    ],
+    "steps": [
+      { "text": "Cook noodles and toss.", "minutes": 10 }
+    ],
+    "source": "https://example.com/soba"
+  },
+  {
+    "id": "r-berry-parfait",
+    "title": "Berry Yogurt Parfait",
+    "image": "https://images.unsplash.com/photo-1467453678174-768ec283a940?auto=format&fit=crop&w=1200&q=60",
+    "cuisine": "Global",
+    "diets": ["vegetarian"],
+    "difficulty": "easy",
+    "totalTime": 6,
+    "servings": 1,
+    "nutrition": { "cal": 280, "protein": 12, "carbs": 34, "fat": 8 },
+    "tags": ["snack", "breakfast"],
+    "ingredients": [
+      { "name": "yogurt", "qty": 1, "unit": "cup" },
+      { "name": "berries", "qty": 1, "unit": "cup" },
+      { "name": "granola", "qty": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      { "text": "Layer ingredients in a glass.", "minutes": 4 }
+    ],
+    "source": "https://example.com/parfait"
+  }
+]

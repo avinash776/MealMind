@@ -1,0 +1,16 @@
+{
+  "name": "smart-recipe-meal-planner",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:backend dev:frontend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  },
+  "dependencies": {
+    "firebase": "^12.2.1"
+  }
+}
